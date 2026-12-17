@@ -20,6 +20,7 @@ create table job_postings_fact (
     company_id int,
     job_title_short varchar(255),
     job_title text,
+    job_location text,
     job_via text,
     job_schedule_type text,
     job_work_from_home boolean,
