@@ -12,6 +12,16 @@ The project loads job posting data from CSV files, organizes it into a relationa
 4. Which skills have the highest average salaries?
 5. Which skills combine strong demand with competitive pay?
 
+## Data Source
+
+The raw CSV dataset (~168 MB) is excluded from this repository to stay within GitHub's file size limits.
+
+1. Extract `csv_files.zip` into the project root as `csv_files/`.
+2. Run the setup scripts in `sql_queries/` in order:
+   - `create_database.sql`
+   - `create_table.sql`
+   - `load_data.sql`
+
 ## Dataset
 
 The project uses four CSV datasets:
